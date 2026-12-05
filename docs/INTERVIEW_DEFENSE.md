@@ -1,4 +1,4 @@
-# KStream-Lake — Interview Defense Guide
+# KStream-Lake: Interview Defense Guide
 
 ## 1. The 30-Second Elevator Pitch
 "I built **KStream-Lake** to address the architectural divide between low-latency operational event processing and cost-effective historical analytics. 

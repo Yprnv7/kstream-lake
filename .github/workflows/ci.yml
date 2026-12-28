@@ -34,8 +34,7 @@ jobs:
 
     - name: Install Python Lakehouse Dependencies
       run: |
-        python -m pip install --upgrade pip
-        pip install -r python/requirements.txt
+        pip install --require-hashes -r python/requirements.lock
 
     - name: Run Python Lakehouse and OLAP Tests
       run: |
